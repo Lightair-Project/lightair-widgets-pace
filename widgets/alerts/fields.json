@@ -1,0 +1,195 @@
+{
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 7,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Follow",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Label",
+  "value": "New sub",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Donation",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Cheer",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Raid",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Redeem",
+  "group": "Redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Redeems"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ahead (accent)",
+  "value": "#3DDC84",
+  "group": "Look"
+ },
+ "behind": {
+  "type": "colorpicker",
+  "label": "Behind",
+  "value": "#FF6B6B",
+  "group": "Look"
+ },
+ "gold": {
+  "type": "colorpicker",
+  "label": "Gold (best segment)",
+  "value": "#F5C542",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 88,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

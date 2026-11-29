@@ -1,0 +1,138 @@
+{
+ "game": {
+  "type": "text",
+  "label": "Game",
+  "value": "Cavern Dash",
+  "group": "Run"
+ },
+ "category": {
+  "type": "text",
+  "label": "Category",
+  "value": "Any%",
+  "group": "Run"
+ },
+ "splitNames": {
+  "type": "textfield",
+  "label": "Split names (one per line)",
+  "value": "Mossy Gate\nLantern Hall\nClockwork\nDrowned Stairs\nGlass Bridge\nEmber Vault\nTide Engine\nFinal Descent",
+  "group": "Run"
+ },
+ "comparison": {
+  "type": "dropdown",
+  "label": "Compare against",
+  "value": "pb",
+  "options": {
+   "pb": "Personal best",
+   "best": "Best segments",
+   "none": "Nothing"
+  },
+  "group": "Run"
+ },
+ "decimals": {
+  "type": "dropdown",
+  "label": "Decimals",
+  "value": "2",
+  "options": {
+   "0": "0",
+   "1": "1",
+   "2": "2",
+   "3": "3"
+  },
+  "group": "Run"
+ },
+ "countAttempts": {
+  "type": "checkbox",
+  "label": "Count an attempt when a run starts",
+  "value": true,
+  "group": "Run"
+ },
+ "pbTimes": {
+  "type": "textfield",
+  "label": "Personal best, time at each split (one per line)",
+  "value": "0:48.31\n1:52.06\n2:51.40\n4:04.88\n5:01.15\n6:28.72\n7:32.09\n8:50.60",
+  "group": "Times"
+ },
+ "bestSegments": {
+  "type": "textfield",
+  "label": "Best segments, time of each split (one per line)",
+  "value": "0:46.80\n1:01.90\n0:57.20\n1:11.50\n0:54.90\n1:24.00\n1:01.30\n1:16.20",
+  "group": "Times"
+ },
+ "clearTimes": {
+  "type": "button",
+  "label": "Go back to the typed times",
+  "group": "Times"
+ },
+ "split": {
+  "type": "button",
+  "label": "Split",
+  "group": "Run controls"
+ },
+ "undo": {
+  "type": "button",
+  "label": "Undo split",
+  "group": "Run controls"
+ },
+ "skip": {
+  "type": "button",
+  "label": "Skip split",
+  "group": "Run controls"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Run controls"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Run controls"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Run controls"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ahead (accent)",
+  "value": "#3DDC84",
+  "group": "Look"
+ },
+ "behind": {
+  "type": "colorpicker",
+  "label": "Behind",
+  "value": "#FF6B6B",
+  "group": "Look"
+ },
+ "gold": {
+  "type": "colorpicker",
+  "label": "Gold (best segment)",
+  "value": "#F5C542",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 88,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

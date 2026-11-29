@@ -1,0 +1,53 @@
+@font-face{font-family:'JetBrains Mono';src:url(fonts/jetbrains-mono-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'JetBrains Mono';src:url(fonts/jetbrains-mono-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Pace: near-black plates, tabular monospace numbers, green ahead, red behind, gold best. */
+:root { --s: 1; --po: .88; --ah: #3DDC84; --be: #FF6B6B; --go: #F5C542; }
+.w { font-family: 'Barlow Semi Condensed', system-ui, sans-serif; color: #E8EDEA; }
+.mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.pl { background: rgba(11, 14, 12, var(--po)); border: 1px solid #2C3631; }
+.up { text-transform: uppercase; letter-spacing: .08em; }
+.ahead { color: var(--ah); }
+.behind { color: var(--be); }
+.gold { color: var(--go); }
+.mut { color: #98A39D; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb { font-size: calc(16px * var(--s)); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #98A39D; }
+.tag { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 16px; padding: 1px 6px; border: 1px solid #4a5650; color: #E8EDEA; line-height: 20px; flex: none; text-align: center; }
+.roll { animation: roll .12s ease-out; }
+@keyframes roll { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.ic { fill: none; stroke: currentColor; stroke-linecap: square; }
+
+.box { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; }
+.hd { padding: 12px 18px; border-bottom: 1px solid #2C3631; }
+.gm { font-size: calc(24px * var(--s)); font-weight: 700; line-height: 1.2; }
+.sb { font-size: calc(18px * var(--s)); color: #98A39D; line-height: 1.25; }
+.body { flex: 1; min-height: 0; overflow: hidden; }
+.rows { transition: transform .2s ease; }
+.rw { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 18px; font-size: calc(22px * var(--s)); }
+.rw.cur { background: #1d2a24; box-shadow: inset 0 0 0 1px var(--ah); }
+.rw.nx { color: #98A39D; }
+.nm { flex: 1; min-width: 0; font-weight: 600; }
+.rw.cur .nm { font-weight: 700; }
+.dl { font-size: calc(20px * var(--s)); white-space: nowrap; }
+.tm { width: calc(100px * var(--s)); text-align: right; font-size: calc(20px * var(--s)); }
+.ft { display: flex; gap: 10px; padding: 12px 18px; border-top: 1px solid #2C3631; }
+.ft > div { flex: 1; }
+.ft .r { text-align: right; }
+.big { font-size: calc(24px * var(--s)); font-weight: 700; }
+.reduce-motion .rows { transition: none; }

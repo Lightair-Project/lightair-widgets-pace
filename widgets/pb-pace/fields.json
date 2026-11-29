@@ -1,0 +1,97 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "PB pace?",
+  "group": "Prediction"
+ },
+ "lockAt": {
+  "type": "number",
+  "label": "Lock bets when this split starts (0: by hand)",
+  "value": 6,
+  "min": 0,
+  "max": 40,
+  "group": "Prediction"
+ },
+ "minBet": {
+  "type": "number",
+  "label": "Smallest bet (points)",
+  "value": 10,
+  "min": 1,
+  "group": "Prediction"
+ },
+ "maxBet": {
+  "type": "number",
+  "label": "Largest bet (points, 0: any)",
+  "value": 0,
+  "min": 0,
+  "group": "Prediction"
+ },
+ "start": {
+  "type": "button",
+  "label": "Open the prediction",
+  "group": "Prediction"
+ },
+ "lock": {
+  "type": "button",
+  "label": "Lock bets",
+  "group": "Prediction"
+ },
+ "yesWon": {
+  "type": "button",
+  "label": "!yes was right",
+  "group": "Result"
+ },
+ "noWon": {
+  "type": "button",
+  "label": "!no was right",
+  "group": "Result"
+ },
+ "refund": {
+  "type": "button",
+  "label": "Cancel and give points back",
+  "group": "Result"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ahead (accent)",
+  "value": "#3DDC84",
+  "group": "Look"
+ },
+ "behind": {
+  "type": "colorpicker",
+  "label": "Behind",
+  "value": "#FF6B6B",
+  "group": "Look"
+ },
+ "gold": {
+  "type": "colorpicker",
+  "label": "Gold (best segment)",
+  "value": "#F5C542",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 88,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

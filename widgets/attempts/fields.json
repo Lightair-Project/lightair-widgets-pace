@@ -1,0 +1,69 @@
+{
+ "addAttempt": {
+  "type": "button",
+  "label": "Add an attempt",
+  "group": "Counts"
+ },
+ "takeAttempt": {
+  "type": "button",
+  "label": "Take an attempt away",
+  "group": "Counts"
+ },
+ "addFinished": {
+  "type": "button",
+  "label": "Add a finished run",
+  "group": "Counts"
+ },
+ "takeFinished": {
+  "type": "button",
+  "label": "Take a finished run away",
+  "group": "Counts"
+ },
+ "resetAttempts": {
+  "type": "button",
+  "label": "Reset both to 0",
+  "group": "Counts"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ahead (accent)",
+  "value": "#3DDC84",
+  "group": "Look"
+ },
+ "behind": {
+  "type": "colorpicker",
+  "label": "Behind",
+  "value": "#FF6B6B",
+  "group": "Look"
+ },
+ "gold": {
+  "type": "colorpicker",
+  "label": "Gold (best segment)",
+  "value": "#F5C542",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 88,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

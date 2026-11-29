@@ -1,0 +1,53 @@
+{
+ "id": "io.github.lightair-project.pace",
+ "name": "Pace",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "Overlays for speedruns: splits that compare against a personal best and best segments, a run timer, an attempts counter, sum of best, a chat prediction on whether the run is on PB pace, plus alerts, chat, recent events and a goal, in near-black plates with green for ahead, red for behind and gold for best segments.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/splits"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/timer"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/attempts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/sum-of-best"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/pb-pace"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  }
+ ]
+}
